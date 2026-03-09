@@ -8,9 +8,10 @@ GET http://{{host}}:{{port}}/students/1
 
 
 ### Création d'un étudiant
-
+//le content-type indique que le corps de la requête est au format JSON
+// le corps de la requête contient les données de l'étudiant à créer (name, firstname, age sont pareils que dans le contrôleur)
 POST http://{{host}}:{{port}}/students/
-content-type: application/json
+content-type: application/json  
 
 {
   "name": "New",
